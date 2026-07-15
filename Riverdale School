@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Riverdale School | Main Campus</title>
+    <style>
+        :root {
+            --primary-blue: #0A3C7D;
+            --secondary-blue: #1554A3;
+            --accent-gold: #F1C40F;
+            --light-bg: #F4F7FA;
+            --dark-text: #2C3E50;
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--dark-text);
+            background-color: #fff;
+        }
+        /* Top Bar Info */
+        .top-bar {
+            background-color: #05244C;
+            color: white;
+            padding: 8px 5%;
+            font-size: 14px;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+        .top-bar a {
+            color: var(--accent-gold);
+            text-decoration: none;
+        }
+        /* Navigation */
+        header {
+            background-color: var(--primary-blue);
+            color: white;
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .logo-area h1 {
+            font-size: 24px;
+            letter-spacing: 1px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: var(--accent-gold);
+        }
+        .cta-btn {
+            background-color: var(--accent-gold);
+            color: var(--primary-blue) !important;
+            padding: 8px 16px;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(10, 60, 125, 0.85), rgba(21, 84, 163, 0.85)), url('
+https://images.unsplash.com/photo-1523050854058-8df90110c9f1?q=80&w=1200
+') no-repeat center center/cover;
+            height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            padding: 0 20px;
+        }
+        .hero h2 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+        .hero p {
+            font-size: 22px;
+            color: var(--accent-gold);
+            font-style: italic;
+            margin-bottom: 25px;
+        }
+        /* Sections */
+        .container {
+            width: 85%;
+            max-width: 1200px;
+            margin: 60px auto;
+        }
+        .section-title {
+            text-align: center;
+            color: var(--primary-blue);
+            margin-bottom: 40px;
+            position: relative;
+            font-size: 32px;
+        }
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 4px;
+            background: var(--accent-gold);
+            margin: 10px auto 0;
+        }
+        /* Grid Layouts */
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+            gap: 40px;
+        }
+        .card {
+            background: var(--light-bg);
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            border-top: 5px solid var(--primary-blue);
+        }
+        .card h3 {
+            color: var(--primary-blue);
+            margin-bottom: 15px;
+        }
+        .card ul {
+            list-style-position: inside;
+            padding-left: 5px;
+        }
+        .card li {
+            margin-bottom: 8px;
+        }
+        /* Footer */
+        footer {
+            background-color: #05244C;
+            color: white;
+            padding: 50px 5% 20px;
+            font-size: 15px;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        footer h4 {
+            color: var(--accent-gold);
+            margin-bottom: 20px;
+            font-size: 18px;
+        }
+        footer p {
+            margin-bottom: 10px;
+            color: #d1d8e0;
+        }
+        .footer-bottom {
+            text-align: center;
+            margin-top: 40px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding-top: 20px;
+            font-size: 14px;
+            color: #a5b1c2;
+        }
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                text-align: center;
+            }
+            nav {
+                margin-top: 15px;
+            }
+            nav a {
+                margin: 0 10px;
+            }
+            .grid-2 {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Quick Info Contact Ribbon -->
+    <div class="top-bar">
+        <div>📍 Dhakesswary road, Dhaka, Bangladesh</div>
+        <div>📞 Call Us: <a href="tel:+8801712511289">+880 1712-511289</a> | ✉️ riverdalesc12@gmail.com</div>
+    </div>
+    <!-- Main Navigation Header -->
+    <header>
+        <div class="logo-area">
+            <h1>RIVERDALE SCHOOL</h1>
+        </div>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#academics">Academics</a>
+            <a href="#facilities">Facilities</a>
+            <a href="#admissions" class="cta-btn">Admission 2026</a>
+        </nav>
+    </header>
+    <!-- Welcome Hero Showcase Section -->
+    <section class="hero">
+        <h2>Riverdale School - Main Campus</h2>
+        <p>"Seek Knowledge, lots of creative activities, games"</p>
+    </section>
+    <!-- Core Introduction & Features -->
+    <div class="container" id="about">
+        <h2 class="section-title">Welcome to Our School</h2>
+        <div class="grid-3">
+            <div class="card">
+                <h3>Our Core Mission</h3>
+                <p>To offer a balanced education in academics, character, and creativity while fostering a caring, disciplined environment where every student feels valued.</p>
+            </div>
+            <div class="card">
+                <h3>Why Choose Us?</h3>
+                <ul>
+                    <li>Qualified and caring teachers</li>
+                    <li>Modern classrooms with joyful learning</li>
+                    <li>Moral, academic & personal growth focus</li>
+                    <li>Safe and nurturing environment</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Our Vision</h3>
+                <p>To build a generation of lifelong learners who think critically, act responsibly, and serve humanity with compassion and integrity.</p>
+            </div>
+        </div>
+    </div>
+    <!-- Academics and Curriculum Overview -->
+    <div style="background-color: var(--light-bg); padding: 20px 0;">
+        <div class="container" id="academics">
+            <h2 class="section-title">Academic Excellence</h2>
+            <div class="grid-2">
+                <div style="background: white; padding: 30px; border-radius: 8px;">
+                    <h3>International Curriculum</h3>
+                    <p style="margin-top: 15px;">We offer education tracking from **Pre-Play Group up to O Levels**, strictly following standard modern frameworks:</p>
+                    <ul style="margin-top: 15px; list-style-position: inside;">
+                        <li><strong>Edexcel Curriculum Integration</strong></li>
+                        <li><strong>Cambridge Curriculum Tracks</strong></li>
+                    </ul>
+                </div>
+                <div style="background: white; padding: 30px; border-radius: 8px;">
+                    <h3>Co-Curricular Activities</h3>
+                    <p style="margin-top: 15px;">Learning goes far beyond the book pages. Our students regularly excel in:</p>
+                    <div style="display: flex; justify-content: space-between; margin-top: 15px; flex-wrap: wrap;">
+                        <ul>
+                            <li>Debates & Quizzes</li>
+                            <li>Art and Crafts</li>
+                        </ul>
+                        <ul>
+                            <li>Sports & Games</li>
+                            <li>Social Awareness Events</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- School Campus Infrastructure & Facilities Section -->
+    <div class="container" id="facilities">
+        <h2 class="section-title">Our Campus Facilities</h2>
+        <div class="grid-3">
+            <div class="card">
+                <h3>Smart Classrooms</h3>
+                <p>Well-ventilated, bright, and spacious classrooms equipped with multimedia learning resources to foster interactive visual education.</p>
+            </div>
+            <div class="card">
+                <h3>Science & IT Labs</h3>
+                <p>Modern computer and science laboratories engineered to provide students with essential, hands-on empirical practical knowledge.</p>
+            </div>
+            <div class="card">
+                <h3>Safety & Care</h3>
+                <p>Features 24/7 CCTV surveillance across the premises alongside structured health check-ups and expert student counseling modules.</p>
+            </div>
+        </div>
+    </div>
+    <!-- Enrollment and Document Submissions Information Section -->
+    <div style="background-color: #E2E8F0; padding: 20px 0;" id="admissions">
+        <div class="container" style="text-align: center; max-width: 700px;">
+            <h2 class="section-title">Admissions Open for Session 2026</h2>
+            <p style="font-size: 18px; margin-bottom: 20px;">Begin your journey towards standard global leadership with our flexible enrollment structures.</p>
+            <div class="card" style="text-align: left;">
+                <h3 style="text-align: center;">Required Documents</h3>
+                <ul style="margin-top: 15px;">
+                    <li>Official Birth Certificate copies</li>
+                    <li>Recent passport-sized student photos</li>
+                    <li>Academic transcripts/Previous school report cards</li>
+                </ul>
+                <p style="margin-top: 15px; font-size: 14px; text-align: center; color: #7f8c8d;">*Admission evaluation tests and parent interviews will apply according to schedules.</p>
+            </div>
+        </div>
+    </div>
+    <!-- Informative Footer Component -->
+    <footer>
+        <div class="footer-grid">
+            <div>
+                <h4>Main Campus</h4>
+                <p>32 No. Dhakeswari Road, Lalbagh, Dhaka</p>
+                <p>Phone: +880 1712-511289</p>
+                <p>Hours: 9:00 AM - 3:00 PM</p>
+            </div>
+            <div>
+                <h4>Branch Location</h4>
+                <p>81/D Kakrail, Battery Goli, Dhaka</p>
+                <p>Phone: 01821-467266</p>
+            </div>
+            <div>
+                <h4>Online Network</h4>
+                <p>Connect with our administrators instantly via social media tracking channels.</p>
+                <p>Email: riverdalesc12@gmail.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 Riverdale School. All Rights Reserved. Built securely using lightweight standalone modules.
+        </div>
+    </footer>
+</body>
+</html>
